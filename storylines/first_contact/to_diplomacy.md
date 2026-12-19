@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            g.diplomacy_with_rougeauds == true
+        condition: g.diplomacy_with_rougeauds
 on_display:
     - r.happiness -= 5
 actions:

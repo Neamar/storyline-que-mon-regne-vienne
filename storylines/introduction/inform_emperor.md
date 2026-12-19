@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.has_informed_emperor == true
+        condition: sl.has_informed_emperor
 on_display:
     - r.population -= 1
     - g.has_informed_emperor = true
@@ -10,8 +9,7 @@ actions:
     "[Aller explorer la forêt]":
         operations:
             - sl.exploring_forest = true
-        condition:
-            sl.exploring_forest != true
+        condition: NOT sl.exploring_forest
     "[Retourner au campement]":
         operations:
             - sl.praying_stone = true

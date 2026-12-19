@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                sl.pray_together == true
+        condition: sl.pray_together
 actions:
     "[Continuer]":
         operations:

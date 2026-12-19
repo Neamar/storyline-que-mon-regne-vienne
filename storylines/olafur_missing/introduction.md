@@ -1,8 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            g.tutorial_finished == true
+        condition: g.tutorial_finished
 on_display:
     - r.population -= 1
 actions:

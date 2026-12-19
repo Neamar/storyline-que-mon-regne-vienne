@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.is_building_fortifications == true
+        condition: sl.is_building_fortifications
 on_display:
     - r.happiness += 5
     - g.has_fortifications = true
@@ -16,8 +15,7 @@ actions:
     "[Aller explorer la forêt avoisinante]":
         operations:
             - sl.exploring_forest = true
-        condition:
-            sl.exploring_forest != true
+        condition: NOT sl.exploring_forest
 ---
 
 L'ordre à peine donné, Olrik est déjà en train d'organiser les roulements, comme si il avait déjà tout prévu depuis longtemps et n'attendait que votre ordre pour commencer.

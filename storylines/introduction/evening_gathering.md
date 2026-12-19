@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.evening_gathering_with_mens == true
+        condition: sl.evening_gathering_with_mens
 actions:
     "[Aller dormir]":
         operations:

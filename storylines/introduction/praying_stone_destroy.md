@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.destroy_praying_stone == true
+        condition: sl.destroy_praying_stone
 actions:
     "[Aller dormir]":
         operations:

@@ -1,10 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            OR:
-                - sl.try_to_kill == true
-                - sl.try_to_bring == true
+        condition: sl.try_to_kill OR sl.try_to_bring
 actions:
     "Rapport, soldat !":
         operations:

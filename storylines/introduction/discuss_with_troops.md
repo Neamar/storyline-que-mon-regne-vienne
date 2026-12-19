@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.is_discussing_with_troops == true
+        condition: sl.is_discussing_with_troops
 on_display:
     - r.happiness += 10
 actions:

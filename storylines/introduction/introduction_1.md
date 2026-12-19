@@ -1,9 +1,8 @@
 ---
 triggers:
     hard:
-        condition:
-            # Fake condition, always true, to start the story
-            g.happiness == g.happiness
+        # Fake condition, always true, to start the story
+        condition: g.happiness == g.happiness
 actions:
     "[Donner l'ordre aux troupes de se préparer pour un départ à l'aube]":
         operations:

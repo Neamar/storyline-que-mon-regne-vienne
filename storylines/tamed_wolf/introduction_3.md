@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.intro_event == 2
+        condition: sl.intro_event == 2
 actions:
     "D'accord, amène-le au camp et nourris-le.":
         operations:

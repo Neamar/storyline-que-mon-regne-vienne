@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.looking_for_enemy == true
+        condition: sl.looking_for_enemy
 actions:
     "[Continuer]":
         operations:

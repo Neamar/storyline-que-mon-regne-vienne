@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.praying_stone == true
+        condition: sl.praying_stone
 actions:
     "Remettons d'aplomb ce monument historique.":
         operations:

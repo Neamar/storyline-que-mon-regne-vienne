@@ -1,8 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            sl.tavern_may_open == true
+        condition: sl.tavern_may_open
 actions:
     "J'ai déjà pris ma décision. Cette taverne sera ouverte.":
         operations:

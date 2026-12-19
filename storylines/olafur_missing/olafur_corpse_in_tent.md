@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.discuss_in_tent == true
+        condition: sl.discuss_in_tent
 on_display:
     - r.population -= 1
 actions:

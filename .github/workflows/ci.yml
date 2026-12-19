@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: sudo apt-get install -y graphviz
+      - run: mkdir -p /tmp/story
+      - run: npm run compile -- /tmp/story/story.json
+      - run: npm run chart -- /tmp/story/story.json /tmp/story/chart.json /tmp/story/chart.dot
+      - run: dot -Tsvg -o /tmp/story/chart.svg /tmp/story/chart.dot
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story
+          path: /tmp/story

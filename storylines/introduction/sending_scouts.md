@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.has_sent_scouts == true
+        condition: sl.has_sent_scouts
 on_display:
     - r.population -= 3
     - g.has_sent_scouts = true
@@ -10,8 +9,7 @@ actions:
     "[Aller explorer la forêt]":
         operations:
             - sl.exploring_forest = true
-        condition:
-            sl.exploring_forest != true
+        condition: NOT sl.exploring_forest
     "[Faire le point avec Olrik]":
             operations:
             - sl.is_discussing_with_olrik = true

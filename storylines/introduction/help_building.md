@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.is_helping_build == true
+        condition: sl.is_helping_build
 actions:
     "[Aller dormir]":
         operations:

@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                sl.punish_eric_2 == true
+        condition: sl.punish_eric_2
 actions:
     "[Ne pas répondre]":
         operations:

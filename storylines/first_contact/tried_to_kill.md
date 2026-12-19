@@ -1,10 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                AND:
-                    - sl.try_to_kill == true
-                    - sl.debrief == true
+        condition: sl.try_to_kill AND sl.debrief
 actions:
     "Très bien ! Mes ordres ne changent pas. Tous les autres, retournez au boulot !":
         operations:

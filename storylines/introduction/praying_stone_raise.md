@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.raise_praying_stone == true
+        condition: sl.raise_praying_stone
 actions:
     "[Envoyer les hommes se coucher]":
         operations:

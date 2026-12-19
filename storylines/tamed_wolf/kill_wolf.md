@@ -1,10 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            AND:
-                - sl.tamed_wolf_in_the_woods == true
-                - sl.hasnt_spoken_to_steinar != true
+        condition: sl.tamed_wolf_in_the_woods AND NOT sl.hasnt_spoken_to_steinar
 actions:
     "[Continuer]":
         operations: []

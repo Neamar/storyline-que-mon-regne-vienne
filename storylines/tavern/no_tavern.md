@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.no_tavern == true
+        condition: sl.no_tavern
 actions:
     "Je te fais confiance, Bahil. Ne refais plus jamais ça.":
         operations:

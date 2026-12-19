@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                sl.punish_eric_3 == true
+        condition: sl.punish_eric_3
 on_display:
     - r.population -= 1
 actions:

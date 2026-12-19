@@ -1,8 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            g.tutorial_finished == true
+        condition: g.tutorial_finished
 on_display:
     - r.food += 2
     - sl.introduction_step = 2

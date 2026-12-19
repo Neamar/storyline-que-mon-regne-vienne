@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.discuss_in_front_of_camp == true
+        condition: sl.discuss_in_front_of_camp
 actions:
     "[Écouter leur récit]":
         operations:
