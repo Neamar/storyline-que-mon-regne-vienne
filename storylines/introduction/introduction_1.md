@@ -1,8 +1,8 @@
 ---
 triggers:
     hard:
-        # Fake condition, always true, to start the story
-        condition: g.happiness == g.happiness
+        # The very first event of the story
+        condition: NOT sl.intro_event
 actions:
     "[Donner l'ordre aux troupes de se préparer pour un départ à l'aube]":
         operations:
