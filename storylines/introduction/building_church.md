@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.is_building_church == true
+        condition: sl.is_building_church
 on_display:
     - r.happiness += 10
     - g.has_church = true

@@ -1,10 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            OR:
-                - sl.kill_him == true
-                - sl.bring_him_alive == true
+        condition: sl.kill_him OR sl.bring_him_alive
 on_display:
     - r.population -= 1
 actions:

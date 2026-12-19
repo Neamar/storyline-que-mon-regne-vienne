@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.intro_event == 5
+        condition: sl.intro_event == 5
 on_display:
     - r.food -= 5
 actions:

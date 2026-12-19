@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.drink_some == true
+        condition: sl.drink_some
 actions:
     "Ouvre ta taverne !":
         operations:

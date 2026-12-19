@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.bahil_leaves == true
+        condition: sl.bahil_leaves
 actions:
     "[Continuer]":
         operations:

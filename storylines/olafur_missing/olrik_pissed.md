@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.olrik_pissed == true
+        condition: sl.olrik_pissed
 actions:
     "[Continuer]":
         operations: []

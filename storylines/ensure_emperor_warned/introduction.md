@@ -1,11 +1,8 @@
 ---
 triggers:
     soft:
-        condition:
-            AND:
-                - g.tutorial_finished == true
-                - g.has_informed_emperor != true
-                # TODO: ensure this is only called at least a certain amount of turn after the introduction
+        # TODO: ensure this is only called at least a certain amount of turn after the introduction
+        condition: g.tutorial_finished AND NOT g.has_informed_emperor
         weight: 10
 on_display:
     - r.population -= 1

@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.rebuke_olrik == true
+        condition: sl.rebuke_olrik
 actions:
     "[Continuer]":
         operations: []

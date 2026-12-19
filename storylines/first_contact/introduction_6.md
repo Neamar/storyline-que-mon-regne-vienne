@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                sl.introduction_step == 6
+        condition: sl.introduction_step == 6
 actions:
     "[Hurler pour avoir le retour de la discipline]":
         operations:

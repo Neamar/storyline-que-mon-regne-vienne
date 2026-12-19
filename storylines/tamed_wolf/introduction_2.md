@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.intro_event == 1
+        condition: sl.intro_event == 1
 actions:
     "Tu es sûr que ce n'est pas une bête sauvage ?":
         operations:

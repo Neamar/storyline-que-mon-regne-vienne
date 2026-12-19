@@ -1,11 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            AND:
-                - g.tutorial_finished == true
-                - g.has_sent_scouts == true
-                - sl.introduction_step >= 3
+        condition: g.tutorial_finished AND g.has_sent_scouts AND sl.introduction_step >= 3
 
 on_display:
     - r.population += 3

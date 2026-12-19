@@ -1,8 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            sl.do_nothing == true
+        condition: sl.do_nothing
 on_display:
     - r.population -= 1
     - r.happiness -= 5

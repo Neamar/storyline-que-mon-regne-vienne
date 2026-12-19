@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.tamed_wolf_in_camp == true
+        condition: sl.tamed_wolf_in_camp
 actions:
     "[Continuer]":
         operations: []

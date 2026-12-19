@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                sl.punish_eric == true
+        condition: sl.punish_eric
 actions:
     "[Éviter le regard d'Éric]":
         operations:

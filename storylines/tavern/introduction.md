@@ -1,8 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            g.tutorial_finished == true
+        condition: g.tutorial_finished
 actions:
     "Avec plaisir !":
         operations:

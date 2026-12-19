@@ -1,10 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                AND:
-                    - sl.try_to_bring == true
-                    - sl.debrief == true
+        condition: sl.try_to_bring AND sl.debrief
 actions:
     "Je ne pense pas que nous la reverrons de si tôt.":
         operations:

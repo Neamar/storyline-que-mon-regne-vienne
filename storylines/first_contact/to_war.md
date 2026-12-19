@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            g.war_with_rougeauds == true
+        condition: g.war_with_rougeauds
 on_display:
     - r.happiness += 5
 actions:

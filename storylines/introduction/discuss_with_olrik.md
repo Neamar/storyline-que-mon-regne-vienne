@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.is_discussing_with_olrik == true
+        condition: sl.is_discussing_with_olrik
 actions:
     "[Rester avec les hommes pour la veillée au coin du feu]":
         operations:

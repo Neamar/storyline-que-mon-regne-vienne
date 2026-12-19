@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-                sl.introduction_step == 7
+        condition: sl.introduction_step == 7
 actions:
     "Éric était responsable de garder le camp, et son inaction a coûté une vie. Il doit être puni.":
         operations:

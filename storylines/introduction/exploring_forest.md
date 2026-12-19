@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.exploring_forest == true
+        condition: sl.exploring_forest
 actions:
     "[Suivre le sentier de gauche]":
         operations:

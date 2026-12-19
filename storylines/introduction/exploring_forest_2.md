@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.exploring_forest_back == true
+        condition: sl.exploring_forest_back
 actions:
     "[Aller dormir]":
         operations:

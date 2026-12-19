@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.fleeing_confirmed == true
+        condition: sl.fleeing_confirmed
 ---
 
 Olrik ne dit plus rien, et rejoint le groupe d'hommes occupés à démonter la tente centrale.

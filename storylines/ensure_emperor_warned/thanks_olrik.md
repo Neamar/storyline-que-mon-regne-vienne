@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.thanks_olrik == true
+        condition: sl.thanks_olrik
 actions:
     "[Continuer]":
         operations: []

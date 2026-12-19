@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.olrik_fight == true
+        condition: sl.olrik_fight
 ---
 
 Olrik saute en arrière, esquivant le mouvement d'épée -- il s'était clairement préparé à l'éventualité.

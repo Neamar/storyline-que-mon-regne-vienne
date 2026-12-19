@@ -1,10 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            AND:
-                - sl.bring_him_alive == true
-                - sl.listen_to_explanation == true
+        condition: sl.bring_him_alive AND sl.listen_to_explanation
 actions:
     "[Les remercier, et enterrer la tête vous-même]":
         operations:

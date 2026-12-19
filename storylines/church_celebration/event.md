@@ -1,10 +1,7 @@
 ---
 triggers:
     soft:
-        condition:
-            AND:
-                - g.has_church == true
-                - g.tutorial_finished == true
+        condition: g.has_church AND g.tutorial_finished
 on_display:
     - r.happiness += 10
 actions:

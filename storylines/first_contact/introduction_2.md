@@ -1,8 +1,7 @@
 ---
 triggers:
     hard:
-        condition:
-            sl.introduction_step == 2
+        condition: sl.introduction_step == 2
 actions:
     "[Continuer]":
         operations:
