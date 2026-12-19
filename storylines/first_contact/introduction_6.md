@@ -1,14 +1,14 @@
 ---
 triggers:
     hard:
-        condition: sl.introduction_step == 6
+        condition: g.first_contact_step == 6
 actions:
     "[Hurler pour avoir le retour de la discipline]":
         operations:
-            - sl.introduction_step = 7
+            - g.first_contact_step = 7
     "[Rechercher l'origine de ce vacarme]":
         operations:
-            - sl.introduction_step = 7
+            - g.first_contact_step = 7
 ---
 
 Vous sortez de la tente. Il pleut dehors, et la pluie vous fait rapidement émerger complètement du sommeil.

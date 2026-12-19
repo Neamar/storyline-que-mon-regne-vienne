@@ -1,11 +1,11 @@
 ---
 triggers:
     hard:
-        condition: sl.introduction_step == 2
+        condition: g.first_contact_step == 2
 actions:
     "[Continuer]":
         operations:
-            - sl.introduction_step = 3
+            - g.first_contact_step = 3
 
 ---
 

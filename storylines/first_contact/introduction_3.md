@@ -2,7 +2,7 @@
 triggers:
     soft:
         # Only display this event when we've discovered the Rougeaud camp, OR we never sent any scouts during the introduction
-        condition: sl.introduction_step == 3 AND (g.rougeaud_discovered OR NOT g.has_sent_scouts)
+        condition: g.first_contact_step == 3 AND (g.rougeaud_discovered OR NOT g.has_sent_scouts)
 actions:
     "Tirez à vue, pour tuer.":
         operations:

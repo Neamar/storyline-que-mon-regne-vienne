@@ -5,10 +5,10 @@ triggers:
 actions:
     "[Sortir de la tente en prenant votre épée]":
         operations:
-            - sl.introduction_step = 6
+            - g.first_contact_step = 6
     "[Sortir de la tente sans épée]":
         operations:
-            - sl.introduction_step = 6
+            - g.first_contact_step = 6
 ---
 
 Vikar et Olrik sont devant vous. Ligoté, à genoux, ils ricanent en se lancant la tête décapitée de l'Empereur.

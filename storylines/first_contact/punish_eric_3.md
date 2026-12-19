@@ -7,7 +7,7 @@ on_display:
 actions:
     "[Continuer]":
         operations:
-            - sl.introduction_step = 8
+            - g.first_contact_step = 8
 ---
 
 Tandis que vous remettez le bâillon, les coups de pelles reprennent, enfouissant le corps d'Éric sous la terre meuble.

@@ -1,7 +1,9 @@
 ---
 triggers:
     soft:
-        condition: g.tutorial_finished
+        # Wait for the main plot (first_contact) to move on, then come before its next soft event
+        condition: g.first_contact_step >= 3
+        weight: 2
 on_display:
     - r.population -= 1
 actions:

@@ -1,7 +1,7 @@
 ---
 triggers:
     hard:
-        condition: sl.introduction_step == 9 AND g.rougeaud_discovered
+        condition: g.first_contact_step == 9 AND g.rougeaud_discovered
 actions:
     "Partons en guerre":
         operations:
