@@ -21,6 +21,6 @@
   },
   "homepage": "https://github.com/Neamar/story-que-mon-regne-vienne#readme",
   "devDependencies": {
-    "storylines": "^3.0.1"
+    "storylines": "^4.0.0"
   }
 }
