@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.discuss_in_front_of_camp
+trigger:
+    condition: sl.discuss_in_front_of_camp
+    weight: 101
 actions:
     "[Écouter leur récit]":
         operations:

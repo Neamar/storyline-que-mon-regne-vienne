@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: g.first_contact_step == 8
+trigger:
+    condition: g.first_contact_step == 8
+    weight: 101
 actions:
     "Nous devons trouver l'ennemi":
         operations:

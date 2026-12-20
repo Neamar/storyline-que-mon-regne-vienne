@@ -1,7 +1,6 @@
 ---
-triggers:
-    soft:
-        condition: sl.kill_him OR sl.bring_him_alive
+trigger:
+    condition: sl.kill_him OR sl.bring_him_alive
 actions:
     "[Faire signe aux hommes de l'expédition de rentrer sous la tente]":
         operations:

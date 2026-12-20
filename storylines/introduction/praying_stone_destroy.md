@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.destroy_praying_stone
+trigger:
+    condition: sl.destroy_praying_stone
+    weight: 101
 actions:
     "[Aller dormir]":
         operations:

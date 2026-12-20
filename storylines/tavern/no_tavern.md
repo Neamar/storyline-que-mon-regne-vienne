@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.no_tavern
+trigger:
+    condition: sl.no_tavern
+    weight: 101
 actions:
     "Je te fais confiance, Bahil. Ne refais plus jamais ça.":
         operations:

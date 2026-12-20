@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.olrik_fight
+trigger:
+    condition: sl.olrik_fight
+    weight: 101
 ---
 
 Olrik saute en arrière, esquivant le mouvement d'épée -- il s'était clairement préparé à l'éventualité.

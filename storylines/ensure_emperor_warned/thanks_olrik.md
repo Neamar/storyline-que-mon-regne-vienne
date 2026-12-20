@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.thanks_olrik
+trigger:
+    condition: sl.thanks_olrik
+    weight: 101
 actions:
     "[Continuer]":
         operations: []

@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.exploring_forest_back
+trigger:
+    condition: sl.exploring_forest_back
+    weight: 101
 actions:
     "[Aller dormir]":
         operations:

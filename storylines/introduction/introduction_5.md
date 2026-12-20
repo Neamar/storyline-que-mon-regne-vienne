@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.intro_event == 5
+trigger:
+    condition: sl.intro_event == 5
+    weight: 101
 on_display:
     - r.food -= 5
 actions:

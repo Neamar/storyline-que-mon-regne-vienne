@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.drink_some
+trigger:
+    condition: sl.drink_some
+    weight: 101
 actions:
     "Ouvre ta taverne !":
         operations:

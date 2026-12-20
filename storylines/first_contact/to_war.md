@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: g.war_with_rougeauds
+trigger:
+    condition: g.war_with_rougeauds
+    weight: 101
 on_display:
     - r.happiness += 5
 actions:

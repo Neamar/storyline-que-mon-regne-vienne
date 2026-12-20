@@ -1,9 +1,8 @@
 ---
-triggers:
-    soft:
-        # Wait for the main plot (first_contact) to move on, then come before its next soft event
-        condition: g.first_contact_step >= 6
-        weight: 2
+trigger:
+    # Wait for the main plot (first_contact) to move on, then come before its next low-weight event
+    condition: g.first_contact_step >= 6
+    weight: 2
 actions:
     "Pas maintenant, je n'ai pas le temps":
         operations:

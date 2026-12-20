@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.praying_stone
+trigger:
+    condition: sl.praying_stone
+    weight: 101
 actions:
     "Remettons d'aplomb ce monument historique.":
         operations:

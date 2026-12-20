@@ -1,7 +1,6 @@
 ---
-triggers:
-    soft:
-        condition: g.tutorial_finished
+trigger:
+    condition: g.tutorial_finished
 on_display:
     - r.food += 2
     - g.first_contact_step = 2

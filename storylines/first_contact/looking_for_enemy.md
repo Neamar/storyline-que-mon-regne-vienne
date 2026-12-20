@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.looking_for_enemy
+trigger:
+    condition: sl.looking_for_enemy
+    weight: 101
 actions:
     "[Continuer]":
         operations:

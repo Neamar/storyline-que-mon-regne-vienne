@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.tamed_wolf_in_the_woods AND NOT sl.hasnt_spoken_to_steinar
+trigger:
+    condition: sl.tamed_wolf_in_the_woods AND NOT sl.hasnt_spoken_to_steinar
+    weight: 101
 actions:
     "[Continuer]":
         operations: []

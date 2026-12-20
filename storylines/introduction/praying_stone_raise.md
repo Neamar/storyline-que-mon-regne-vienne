@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.raise_praying_stone
+trigger:
+    condition: sl.raise_praying_stone
+    weight: 101
 actions:
     "[Envoyer les hommes se coucher]":
         operations:

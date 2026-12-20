@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.is_helping_build
+trigger:
+    condition: sl.is_helping_build
+    weight: 101
 actions:
     "[Aller dormir]":
         operations:

@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.kill_him OR sl.bring_him_alive
+trigger:
+    condition: sl.kill_him OR sl.bring_him_alive
+    weight: 101
 on_display:
     - r.population -= 1
 actions:

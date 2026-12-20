@@ -1,7 +1,6 @@
 ---
-triggers:
-    soft:
-        condition: sl.tavern_is_open
+trigger:
+    condition: sl.tavern_is_open
 on_display:
     - r.happiness += 10
 actions:

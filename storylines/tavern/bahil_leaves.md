@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.bahil_leaves
+trigger:
+    condition: sl.bahil_leaves
+    weight: 101
 actions:
     "[Continuer]":
         operations:

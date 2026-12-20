@@ -1,7 +1,6 @@
 ---
-triggers:
-    soft:
-        condition: sl.try_to_kill OR sl.try_to_bring
+trigger:
+    condition: sl.try_to_kill OR sl.try_to_bring
 actions:
     "Rapport, soldat !":
         operations:

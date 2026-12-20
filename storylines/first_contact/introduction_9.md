@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: g.first_contact_step == 9 AND g.rougeaud_discovered
+trigger:
+    condition: g.first_contact_step == 9 AND g.rougeaud_discovered
+    weight: 101
 actions:
     "Partons en guerre":
         operations:

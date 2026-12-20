@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: g.first_contact_step == 6
+trigger:
+    condition: g.first_contact_step == 6
+    weight: 101
 actions:
     "[Hurler pour avoir le retour de la discipline]":
         operations:

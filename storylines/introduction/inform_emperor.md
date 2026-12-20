@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.has_informed_emperor
+trigger:
+    condition: sl.has_informed_emperor
+    weight: 101
 on_display:
     - r.population -= 1
     - g.has_informed_emperor = true

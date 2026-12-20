@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.bring_him_alive AND sl.listen_to_explanation
+trigger:
+    condition: sl.bring_him_alive AND sl.listen_to_explanation
+    weight: 101
 actions:
     "[Les remercier, et enterrer la tête vous-même]":
         operations:

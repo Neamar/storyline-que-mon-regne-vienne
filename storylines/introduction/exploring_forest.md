@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.exploring_forest
+trigger:
+    condition: sl.exploring_forest
+    weight: 101
 actions:
     "[Suivre le sentier de gauche]":
         operations:

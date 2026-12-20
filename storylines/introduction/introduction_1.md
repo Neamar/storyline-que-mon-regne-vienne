@@ -1,8 +1,8 @@
 ---
-triggers:
-    hard:
-        # The very first event of the story
-        condition: NOT sl.intro_event
+trigger:
+    # The very first event of the story
+    condition: NOT sl.intro_event
+    weight: 101
 actions:
     "[Donner l'ordre aux troupes de se préparer pour un départ à l'aube]":
         operations:

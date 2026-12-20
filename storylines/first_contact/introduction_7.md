@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: g.first_contact_step == 7
+trigger:
+    condition: g.first_contact_step == 7
+    weight: 101
 actions:
     "Éric était responsable de garder le camp, et son inaction a coûté une vie. Il doit être puni.":
         operations:

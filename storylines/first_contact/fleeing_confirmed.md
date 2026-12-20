@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.fleeing_confirmed
+trigger:
+    condition: sl.fleeing_confirmed
+    weight: 101
 ---
 
 Olrik ne dit plus rien, et rejoint le groupe d'hommes occupés à démonter la tente centrale.

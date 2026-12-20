@@ -1,7 +1,6 @@
 ---
-triggers:
-    soft:
-        condition: sl.has_debriefed AND NOT g.has_fortifications
+trigger:
+    condition: sl.has_debriefed AND NOT g.has_fortifications
 actions:
     "Excellente idée !":
         operations:

@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.try_to_bring AND sl.debrief
+trigger:
+    condition: sl.try_to_bring AND sl.debrief
+    weight: 101
 actions:
     "Je ne pense pas que nous la reverrons de si tôt.":
         operations:

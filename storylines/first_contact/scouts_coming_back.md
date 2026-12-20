@@ -1,8 +1,7 @@
 ---
-triggers:
-    soft:
-        condition: g.tutorial_finished AND g.has_sent_scouts AND g.first_contact_step >= 3
-
+trigger:
+    condition: g.tutorial_finished AND g.has_sent_scouts AND g.first_contact_step >= 3
+    
 on_display:
     - r.population += 3
 actions:

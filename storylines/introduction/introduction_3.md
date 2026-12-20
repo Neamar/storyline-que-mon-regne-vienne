@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.intro_event == 3
+trigger:
+    condition: sl.intro_event == 3
+    weight: 101
 actions:
     "Prévenons l'Empereur que nous avons trouvé un emplacement.":
         operations:

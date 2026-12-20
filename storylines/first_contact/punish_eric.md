@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.punish_eric
+trigger:
+    condition: sl.punish_eric
+    weight: 101
 actions:
     "[Éviter le regard d'Éric]":
         operations:

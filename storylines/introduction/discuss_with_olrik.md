@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.is_discussing_with_olrik
+trigger:
+    condition: sl.is_discussing_with_olrik
+    weight: 101
 actions:
     "[Rester avec les hommes pour la veillée au coin du feu]":
         operations:

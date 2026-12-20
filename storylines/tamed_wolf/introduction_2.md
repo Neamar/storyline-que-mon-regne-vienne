@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.intro_event == 1
+trigger:
+    condition: sl.intro_event == 1
+    weight: 101
 actions:
     "Tu es sûr que ce n'est pas une bête sauvage ?":
         operations:

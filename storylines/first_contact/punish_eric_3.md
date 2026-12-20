@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.punish_eric_3
+trigger:
+    condition: sl.punish_eric_3
+    weight: 101
 on_display:
     - r.population -= 1
 actions:

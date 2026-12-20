@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.is_building_church
+trigger:
+    condition: sl.is_building_church
+    weight: 101
 on_display:
     - r.happiness += 10
     - g.has_church = true

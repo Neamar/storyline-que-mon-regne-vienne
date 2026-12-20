@@ -1,7 +1,6 @@
 ---
-triggers:
-    soft:
-        condition: sl.has_debriefed AND g.has_fortifications
+trigger:
+    condition: sl.has_debriefed AND g.has_fortifications
 actions:
     "[Sortir de la tente en prenant votre épée]":
         operations:

@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: g.first_contact_step == 2
+trigger:
+    condition: g.first_contact_step == 2
+    weight: 101
 actions:
     "[Continuer]":
         operations:

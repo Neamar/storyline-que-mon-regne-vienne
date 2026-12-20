@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.discuss_in_tent
+trigger:
+    condition: sl.discuss_in_tent
+    weight: 101
 on_display:
     - r.population -= 1
 actions:

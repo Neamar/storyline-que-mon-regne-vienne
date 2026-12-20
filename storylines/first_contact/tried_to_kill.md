@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.try_to_kill AND sl.debrief
+trigger:
+    condition: sl.try_to_kill AND sl.debrief
+    weight: 101
 actions:
     "Très bien ! Mes ordres ne changent pas. Tous les autres, retournez au boulot !":
         operations:

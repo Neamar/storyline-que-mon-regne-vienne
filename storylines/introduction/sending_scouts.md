@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.has_sent_scouts
+trigger:
+    condition: sl.has_sent_scouts
+    weight: 101
 on_display:
     - r.population -= 3
     - g.has_sent_scouts = true

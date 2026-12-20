@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.olrik_pissed
+trigger:
+    condition: sl.olrik_pissed
+    weight: 101
 actions:
     "[Continuer]":
         operations: []

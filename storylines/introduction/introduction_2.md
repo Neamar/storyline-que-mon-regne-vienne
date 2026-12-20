@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.intro_event == 2
+trigger:
+    condition: sl.intro_event == 2
+    weight: 101
 on_display:
     - r.happiness += 10
     - r.food -= 5

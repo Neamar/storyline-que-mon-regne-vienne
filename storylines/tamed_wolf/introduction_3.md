@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.intro_event == 2
+trigger:
+    condition: sl.intro_event == 2
+    weight: 101
 actions:
     "D'accord, amène-le au camp et nourris-le.":
         operations:

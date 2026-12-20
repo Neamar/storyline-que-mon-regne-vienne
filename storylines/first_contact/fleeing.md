@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.fleeing
+trigger:
+    condition: sl.fleeing
+    weight: 101
 actions:
     "Changement de plan ! On ne va pas se laisser abattre par un homme cornu. Allons chercher son logement !":
         operations:

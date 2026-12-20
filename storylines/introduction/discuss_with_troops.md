@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.is_discussing_with_troops
+trigger:
+    condition: sl.is_discussing_with_troops
+    weight: 101
 on_display:
     - r.happiness += 10
 actions:

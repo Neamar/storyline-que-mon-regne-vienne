@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.is_building_fortifications
+trigger:
+    condition: sl.is_building_fortifications
+    weight: 101
 on_display:
     - r.happiness += 5
     - g.has_fortifications = true

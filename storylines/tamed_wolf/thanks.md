@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.tamed_wolf_in_camp
+trigger:
+    condition: sl.tamed_wolf_in_camp
+    weight: 101
 actions:
     "[Continuer]":
         operations: []

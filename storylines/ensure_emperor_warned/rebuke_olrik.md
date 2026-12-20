@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.rebuke_olrik
+trigger:
+    condition: sl.rebuke_olrik
+    weight: 101
 actions:
     "[Continuer]":
         operations: []

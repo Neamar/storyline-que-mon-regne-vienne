@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.evening_gathering_with_mens
+trigger:
+    condition: sl.evening_gathering_with_mens
+    weight: 101
 actions:
     "[Aller dormir]":
         operations:

@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.punish_eric_2
+trigger:
+    condition: sl.punish_eric_2
+    weight: 101
 actions:
     "[Ne pas répondre]":
         operations:

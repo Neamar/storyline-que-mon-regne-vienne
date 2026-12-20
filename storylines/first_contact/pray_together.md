@@ -1,7 +1,7 @@
 ---
-triggers:
-    hard:
-        condition: sl.pray_together
+trigger:
+    condition: sl.pray_together
+    weight: 101
 actions:
     "[Continuer]":
         operations:
