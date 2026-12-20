@@ -6,13 +6,13 @@ actions:
     "Changement de plan ! On ne va pas se laisser abattre par un homme cornu. Allons chercher son logement !":
         operations:
             - sl.looking_for_enemy = true
-            - sl.introduction_step = 9
+            - g.first_contact_step = 9
             - g.olrik_meter ||= 0
             - g.olrik_meter -= 1
         condition: NOT g.rougeaud_discovered
     "Changement de plan ! Nous savons déjà où le meurtrier se trouve... il est temps de leur montrer la grandeur de l'Empire !":
         operations:
-            - sl.introduction_step = 9
+            - g.first_contact_step = 9
             - g.olrik_meter ||= 0
             - g.olrik_meter -= 1
         condition: g.rougeaud_discovered

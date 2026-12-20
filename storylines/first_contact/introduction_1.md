@@ -4,7 +4,7 @@ triggers:
         condition: g.tutorial_finished
 on_display:
     - r.food += 2
-    - sl.introduction_step = 2
+    - g.first_contact_step = 2
 actions:
     "Instaurons des tours de garde obligatoires.":
         operations:

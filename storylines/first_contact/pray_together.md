@@ -5,7 +5,7 @@ triggers:
 actions:
     "[Continuer]":
         operations:
-            - sl.introduction_step = 8
+            - g.first_contact_step = 8
 ---
 
 Le silence se fait tandis que Vikar vous rejoint à la tête d'une clairière dégagée proche du camp.
